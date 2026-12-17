@@ -29,9 +29,9 @@ class GiftBox<T> {
     // "[item] (wrapped)" ou "[item] (unwrapped)" dependendo do estado de wrapped
     public String getStatus() {
         if (this.wrapped) {
-            return this.item + "(wrapped)";
+            return this.item + " (wrapped)";
         } else {
-            return this.item + "(unwrapped)";
+            return this.item + " (unwrapped)";
         }
     }
 }
